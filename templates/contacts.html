@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контакты</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <style>
+        .menu-header {
+            border-bottom: 2px solid #495057;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="row g-0">
+        <!-- Левое меню -->
+        <div class="col-1 bg-dark vh-100 d-flex flex-column align-items-center pt-3 rounded-start-3">
+            <h5 class="text-light menu-header">Меню</h5>
+            <a class="btn btn-dark w-100 menu-btn" href="#">Главная</a>
+            <a class="btn btn-dark w-100 menu-btn" href="#">Категории</a>
+            <a class="btn btn-dark w-100 menu-btn" href="#">Заказы</a>
+            <a class="btn btn-dark w-100 menu-btn" href="#">Контакты</a>
+        </div>
+
+    <!-- Основной контент -->
+    <div class="col-11">
+        <h1 class="text-center mt-5">Контакты</h1>
+
+        <!-- Форма обратной связи -->
+        <div class="row justify-content-center mt-5">
+            <div class="col-3">
+                <div class="border border-light-subtle rounded p-4">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Имя</label>
+                            <input type="text" class="form-control" id="exampleInputEmail1"
+                                   aria-describedby="emailHelp">
+                        </div>
+                        <div class="mb-3">
+                            <label for="basic-addon1" class="form-label">Почта</label>
+                            <span class="input-group-text" id="basic-addon1">@</span>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleFormControlTextarea1" class="form-label">Сообщение</label>
+                            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+                    </form>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="card border-0">
+                    <div class="card-body">
+                        <h4 class="card-title">Наши контакты</h4>
+                        <p class="card-text">Какая-то фигня на английском. Видимо что-то нужно сочинять, но мне неохота,
+                            потому что мало времени и я совсем нифига не успеваю, и не понимаю, и долги по домашкам
+                            копятся, а еще три курсовых висит и некогда с ними разбираться.</p>
+                        <p class="card-text">Вообщем какое-то очко получается.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Dropdown меню пользователя -->
+<div class="dropdown position-absolute bottom-0 start-0 mb-3 ms-3">
+    <button class="btn btn-dark dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown"
+            aria-expanded="false">
+        Пользователь
+    </button>
+    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+        <li><a class="dropdown-item" href="#">Профиль</a></li>
+        <li><a class="dropdown-item" href="#">Выход</a></li>
+    </ul>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

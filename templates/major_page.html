@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная</title>
+    <link href="../css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        .menu-header {
+            border-bottom: 2px solid #495057;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="row g-0">
+        <!-- Левое меню -->
+        <div class="col-1 bg-dark vh-100 d-flex flex-column align-items-center pt-3 rounded-start-3">
+            <h5 class="text-light menu-header">Меню</h5>
+            <a class="btn btn-dark w-100">Главная</a>
+            <a class="btn btn-dark w-100">Категории</a>
+            <a class="btn btn-dark w-100">Заказы</a>
+            <a class="btn btn-dark w-100">Контакты</a>
+        </div>
+
+        <!-- Основной контент -->
+        <div class="col-11">
+            <h1 class="text-center mt-5">Главная</h1>
+            <h5 class="text-center mt-3 text-secondary">Вы находитесь на сайте, предназначенном для продажи товаров</h5>
+
+            <!-- Карточки товаров -->
+            <div class="row justify-content-center g-5 mt-5">
+                <div class="col-2">
+                    <div class="card h-100">
+                        <h5 class="card-header text-center">Товар 1</h5>
+                        <div class="card-body">
+                            <h4 class="card-title text-center">$ 100</h4>
+                            <p class="card-text text-center">2 GB Storage</p>
+                            <a href="#" class="btn btn-outline-primary w-100">Купить</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-2">
+                    <div class="card h-100">
+                        <h5 class="card-header text-center">Товар 2</h5>
+                        <div class="card-body">
+                            <h4 class="card-title text-center">$ 150</h4>
+                            <p class="card-text text-center">4 GB Storage</p>
+                            <a href="#" class="btn btn-outline-primary w-100 ">Купить</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-2">
+                    <div class="card h-100">
+                        <h5 class="card-header text-center">Товар 3</h5>
+                        <div class="card-body">
+                            <h4 class="card-title text-center">$ 50</h4>
+                            <p class="card-text text-center">1 GB Storage</p>
+                            <a href="#" class="btn btn-outline-primary w-100">Купить</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dropdown меню пользователя -->
+    <div class="dropdown position-absolute bottom-0 start-0 mb-3 ms-3">
+        <button class="btn btn-dark dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+            Пользователь
+        </button>
+        <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <li><a class="dropdown-item" href="#">Профиль</a></li>
+            <li><a class="dropdown-item" href="#">Выход</a></li>
+        </ul>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
