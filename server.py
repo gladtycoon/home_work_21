@@ -41,7 +41,7 @@ class SimpleHandler(BaseHTTPRequestHandler):
 
 
 def run_server(port=8000):
-    """Запуск HTTP-сервера"""
+    """Запуск сервера"""
     server_address = ('', port)
     httpd = HTTPServer(server_address, SimpleHandler)
     print(f'Сервер запущен на порту {port}')
